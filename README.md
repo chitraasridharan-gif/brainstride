@@ -25,6 +25,8 @@
 
 I built BrainStride for my own family first: something calm and encouraging that people of every age could enjoy for a few minutes a day. I then opened it up as a way of giving back to my community with the technology skills I've built over many years.
 
+Accessibility is part of that promise. People with disabilities deserve the same daily moment of fun and focus, so BrainStride is designed with accessibility in mind: large text, read aloud, light and dark modes, no flashing effects, and a Relaxed style with no timers in most games. The games keep being reworked so that colour, speed or touch is never the only way to play, checked by automated tests and, increasingly, by hand.
+
 ## Product principles
 
 | Principle | What it means in practice |
@@ -32,7 +34,7 @@ I built BrainStride for my own family first: something calm and encouraging that
 | **$0 to run, $0 to use** | One static page on GitHub Pages. No server, no database, no paid APIs, no AI calls at runtime. |
 | **Private by design** | Names and progress stay in the browser on the player's device. No accounts. One anonymous visit counter (GoatCounter: no cookies, no personal data), which honours Do Not Track and can be turned off in Settings. |
 | **Works where people are** | About 140 KB compressed on first visit, with a size budget enforced by the checks. Tamil text and fonts load only when needed. After one visit, it works offline. Built for low-bandwidth phones in India as much as for laptops in the US. |
-| **Accessible** | Meets WCAG 2.2 AA (checked automatically). Big tap targets, large-text mode, read aloud, and no flashing effects. |
+| **Accessible** | 0 violations in automated WCAG 2.2 AA checks, with manual reviews for colour-blind players, keyboard play and screen readers in progress. Big tap targets, large-text mode, read aloud, a Relaxed style with no timers in most games, and no flashing effects.  |
 | **Respectful** | No age labels and no health claims. Gentle encouragement, never pressure. Stars reward accuracy, not speed. |
 | **Truly bilingual** | Full Tamil interface and Tamil content, such as Tamil sayings, not just translated labels. |
 
@@ -47,7 +49,7 @@ I built BrainStride for my own family first: something calm and encouraging that
 ## Quality and release process
 
 - **53 unit tests** cover game logic, scoring, coach rules and data migration.
-- **41 automated browser checks** (Playwright) cover every game end to end, accessibility (axe-core, WCAG 2.2 AA), screen fit on six device sizes from iPhone SE to desktop, Tamil text fit, offline mode, the download size budget, and navigation.
+- **42 automated browser checks** (Playwright) cover every game end to end, accessibility (axe-core automated WCAG 2.2 AA checks), screen fit on six device sizes from iPhone SE to desktop, Tamil text fit, offline mode, the download size budget, and navigation.
 - **Preview before live:** every change goes to a private preview first. Nothing ships until it has been reviewed on a real phone.
 - **Feedback loop:** a one-minute feedback form, plus a tester log. For example, a tester noticed that one game's answers could be guessed from grammar alone, and it was redesigned within a day. When the app failed to load on a crowded airport network, it was made 40% lighter and offline-capable the same day, and a size check now guards against regressions.
 
