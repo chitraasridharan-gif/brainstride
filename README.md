@@ -18,7 +18,7 @@
 - **A gentle coach.** It picks today's games, eases new players in over the first week, and suggests when to move up or step back a level.
 - **A Calm corner** with box breathing, gentle breathing, grounding, a body scan, calm colouring and a gratitude moment. Nothing there is scored.
 - **For the whole family.** Play styles (Relaxed, Balanced, Challenge), large text, read aloud, light and dark modes, and US or India content packs.
-- **Works without signal.** After the first visit it opens straight from the phone, even on a plane or with no data.
+- **Play in places without signal or data.** After one visit with a connection, it opens straight from the phone.
 - **Free and not for profit.** No ads, no sign-up, nothing to buy.
 
 ## Why I built it
