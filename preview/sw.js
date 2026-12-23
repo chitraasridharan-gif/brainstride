@@ -2,22 +2,22 @@
 // file next to index.html. The page opens from the phone's copy at once; a fresh copy is fetched in the
 // background and used on the next visit. Only this site's own files are kept; nothing about players is stored here.
 // To switch it off everywhere: deploy a sw.js that only calls self.registration.unregister().
-const VERSION = '3220c993b0';
-const APP = 'bs-app-' + VERSION; const FILES = 'bs-files';   // FILES: content-named files (fonts, Tamil text)
+const VERSION = '465c1be213';
+const APP = 'bs-app-' + VERSION; const FILES = 'bs-files';   // FILES: content-named files (fonts, Tamil text, question banks)
 const SCOPE = self.registration.scope; const PAGE = new URL('./', SCOPE).href;
-const PRECACHE = ["assets/atkinson-400.woff2","assets/atkinson-700.woff2"];
-const TA_RE = /\/assets\/ta-[0-9a-f]+\.js$/;
+const PRECACHE = ["assets/atkinson-400.woff2","assets/atkinson-700.woff2","assets/banks-f7289948dc.js"];
+const TA_RE = /\/assets\/ta-[0-9a-f]+\.js$/; const OLD_RE = /\/assets\/(ta|banks)-[0-9a-f]+\.js$/;
 self.addEventListener('install', e => e.waitUntil((async () => {
   const app = await caches.open(APP); await app.put(PAGE, await fetch(PAGE, { cache: 'no-cache' }));
   const files = await caches.open(FILES); await files.addAll(PRECACHE.map(f => new URL(f, SCOPE).href));
   // Someone who uses Tamil keeps working offline after an update: fetch the new Tamil file too.
-  if ((await files.keys()).some(r => TA_RE.test(r.url))) await files.add(new URL("assets/ta-17b379d51a.js", SCOPE).href).catch(() => {});
+  if ((await files.keys()).some(r => TA_RE.test(r.url))) await files.add(new URL("assets/ta-b07406da88.js", SCOPE).href).catch(() => {});
   await self.skipWaiting();
 })()));
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('bs-app-') && k !== APP) await caches.delete(k);
-  const files = await caches.open(FILES); const keep = new Set([...PRECACHE, "assets/ta-17b379d51a.js"].map(f => new URL(f, SCOPE).href));
-  for (const r of await files.keys()) if (TA_RE.test(r.url) && !keep.has(r.url)) await files.delete(r);
+  const files = await caches.open(FILES); const keep = new Set([...PRECACHE, "assets/ta-b07406da88.js"].map(f => new URL(f, SCOPE).href));
+  for (const r of await files.keys()) if (OLD_RE.test(r.url) && !keep.has(r.url)) await files.delete(r);
   await self.clients.claim();
 })()));
 self.addEventListener('fetch', e => {
@@ -34,7 +34,7 @@ async function page(e) {
   if (kept) { e.waitUntil(fresh.catch(() => {})); return kept; }
   return fresh;
 }
-// Fonts and the Tamil text never change under the same name: the phone's copy if there is one, else fetch and keep.
+// Fonts, the Tamil text and the question banks never change under the same name: the phone's copy if there is one, else fetch and keep.
 async function file(req) {
   const files = await caches.open(FILES); const kept = await files.match(req); if (kept) return kept;
   const r = await fetch(req); if (r.ok) await files.put(req, r.clone()); return r;
