@@ -3,7 +3,7 @@
 **Your brain fitness coach.** Short, friendly brain games for every day, plus a Calm corner, in English and தமிழ் (Tamil).
 
 **▶ Play now:** https://chitraasridharan-gif.github.io/brainstride/
-**Follow:** [@brainstride_official](https://www.instagram.com/brainstride_official/) on Instagram
+**Follow:** [@bstride_official](https://www.instagram.com/bstride_official/) on Instagram
 
 <p>
   <img src="docs/home.png" width="200" alt="Home screen: today's top picks and favourites">

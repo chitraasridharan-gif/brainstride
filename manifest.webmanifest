@@ -1,6 +1,6 @@
 {
- "name": "BrainStride",
- "short_name": "BrainStride",
+ "name": "BStride",
+ "short_name": "BStride",
  "description": "Free brain games and a Calm corner, in English and Tamil.",
  "start_url": "./",
  "scope": "./",
