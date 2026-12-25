@@ -1,4 +1,4 @@
-# BrainStride
+# BStride (formerly BrainStride)
 
 **Your brain fitness coach.** Short, friendly brain games for every day, plus a Calm corner, in English and தமிழ் (Tamil).
 
@@ -23,9 +23,9 @@
 
 ## Why I built it
 
-I built BrainStride for my own family first: something calm and encouraging that people of every age could enjoy for a few minutes a day. I then opened it up as a way of giving back to my community with the technology skills I've built over many years.
+I built BStride for my own family first: something calm and encouraging that people of every age could enjoy for a few minutes a day. I then opened it up as a way of giving back to my community with the technology skills I've built over many years.
 
-Accessibility is part of that promise. People with disabilities deserve the same daily moment of fun and focus, so BrainStride is designed with accessibility in mind: large text, read aloud, light and dark modes, no flashing effects, and a Relaxed style with no timers in most games. The games keep being reworked so that colour, speed or touch is never the only way to play, checked by automated tests and, increasingly, by hand.
+Accessibility is part of that promise. People with disabilities deserve the same daily moment of fun and focus, so BStride is designed with accessibility in mind: large text, read aloud, light and dark modes, no flashing effects, and a Relaxed style with no timers in most games. The games keep being reworked so that colour, speed or touch is never the only way to play, checked by automated tests and, increasingly, by hand.
 
 ## Product principles
 
@@ -55,10 +55,10 @@ Accessibility is part of that promise. People with disabilities deserve the same
 
 ## Made with AI, led by a human
 
-BrainStride was designed and built by **Chitraa Sridharan**, a technology leader, with **Claude** (Anthropic) as an AI pair-programmer. I set the vision, the guardrails ($0, privacy, accessibility, no health claims), the product decisions and the review gates. Claude helped write and test the code.
+BStride was designed and built by **Chitraa Sridharan**, a technology leader, with **Claude** (Anthropic) as an AI pair-programmer. I set the vision, the guardrails ($0, privacy, accessibility, no health claims), the product decisions and the review gates. Claude helped write and test the code.
 
 ## Note
 
-BrainStride is for enjoyment and everyday practice. It is not a medical product and does not diagnose, treat or prevent any condition.
+BStride is for enjoyment and everyday practice. It is not a medical product and does not diagnose, treat or prevent any condition.
 
 © 2026 Chitraa Sridharan. All rights reserved.
