@@ -34,13 +34,13 @@ Accessibility is part of that promise. People with disabilities deserve the same
 | **$0 to run, $0 to use** | One static page on GitHub Pages. No server, no database, no paid APIs, no AI calls at runtime. |
 | **Private by design** | Names and progress stay in the browser on the player's device. No accounts. One anonymous visit counter (GoatCounter: no cookies, no personal data), which honours Do Not Track and can be turned off in Settings. |
 | **Works where people are** | About 140 KB compressed on first visit, with a size budget enforced by the checks. Tamil text and fonts load only when needed. After one visit, it works offline. Built for low-bandwidth phones in India as much as for laptops in the US. |
-| **Accessible** | 0 violations in automated WCAG 2.2 AA checks, with manual reviews for colour-blind players, keyboard play and screen readers in progress. Big tap targets, large-text mode, read aloud, a Relaxed style with no timers in most games, and no flashing effects.  |
+| **Accessible** | 0 violations in automated WCAG 2.2 AA checks, plus manual reviews for colour-blind players, keyboard play and large text. A hands-on VoiceOver check on iPhone is still to do. Big tap targets, large-text mode, read aloud, a Relaxed style with no timers in most games, and no flashing effects.  |
 | **Respectful** | No age labels and no health claims. Gentle encouragement, never pressure. Stars reward accuracy, not speed. |
 | **Truly bilingual** | Full Tamil interface and Tamil content, such as Tamil sayings, not just translated labels. |
 
 ## How it's built
 
-- **Front end:** React 18 and Tailwind CSS, precompiled into one HTML file, plus a few cached files (fonts, Tamil text). Graphics are inline SVG and sounds use the Web Audio API, so there are no image or audio downloads.
+- **Front end:** React 18 and Tailwind CSS, precompiled into one HTML file, plus a few cached files (fonts, question banks, Tamil text). Graphics are inline SVG and sounds use the Web Audio API, so there are no image or audio downloads.
 - **Game engine:** pure, seeded generators for every game at every level, kept separate from the UI so they can be unit-tested. Content is picked "fresh first", so players rarely see repeats.
 - **Coach:** a small rule-based engine (no AI): daily picks, a gentle first week, and level-up suggestions based on recent accuracy.
 - **Offline:** a small service worker keeps a copy on the phone. The app opens from it at once and quietly fetches any new version for next time.
@@ -48,10 +48,10 @@ Accessibility is part of that promise. People with disabilities deserve the same
 
 ## Quality and release process
 
-- **53 unit tests** cover game logic, scoring, coach rules and data migration.
-- **42 automated browser checks** (Playwright) cover every game end to end, accessibility (axe-core automated WCAG 2.2 AA checks), screen fit on six device sizes from iPhone SE to desktop, Tamil text fit, offline mode, the download size budget, and navigation.
-- **Preview before live:** every change goes to a private preview first. Nothing ships until it has been reviewed on a real phone.
-- **Feedback loop:** a one-minute feedback form, plus a tester log. For example, a tester noticed that one game's answers could be guessed from grammar alone, and it was redesigned within a day. When the app failed to load on a crowded airport network, it was made 40% lighter and offline-capable the same day, and a size check now guards against regressions.
+- **66 unit tests** cover game logic, scoring, coach rules and data migration.
+- **48 automated browser checks** (Playwright) cover every game end to end, accessibility (axe-core automated WCAG 2.2 AA checks), screen fit on six device sizes from iPhone SE to desktop, Tamil text fit, offline mode, keyboard play, large text with read aloud, the download size budget, and navigation.
+- **Preview before live:** every change goes to a separate preview page first. Nothing goes live until I approve it.
+- **Feedback loop:** a one-minute feedback form that opens with the player's own progress filled in (they can edit or delete it), plus a tester log. For example, a tester noticed that one game's answers could be guessed from grammar alone, and it was redesigned within a day. When the app failed to load on a crowded airport network, it was made 40% lighter and offline-capable the same day, and a size check now guards against regressions.
 
 ## Made with AI, led by a human
 
