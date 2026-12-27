@@ -2,7 +2,7 @@
 
 **Your brain fitness coach.** Short, friendly brain games for every day, plus a Calm corner, in English and தமிழ் (Tamil).
 
-**▶ Play now:** https://chitraasridharan-gif.github.io/brainstride/
+**▶ Play now:** https://bstride.app
 **Follow:** [@bstride_official](https://www.instagram.com/bstride_official/) on Instagram
 
 <p>
@@ -44,7 +44,7 @@ Accessibility is part of that promise. People with disabilities deserve the same
 - **Game engine:** pure, seeded generators for every game at every level, kept separate from the UI so they can be unit-tested. Content is picked "fresh first", so players rarely see repeats.
 - **Coach:** a small rule-based engine (no AI): daily picks, a gentle first week, and level-up suggestions based on recent accuracy.
 - **Offline:** a small service worker keeps a copy on the phone. The app opens from it at once and quietly fetches any new version for next time.
-- **Hosting:** GitHub Pages, with a web app manifest so it can be added to a phone's home screen.
+- **Hosting:** GitHub Pages at https://bstride.app (repo [bstride-app](https://github.com/chitraasridharan-gif/bstride-app)). The original address, https://chitraasridharan-gif.github.io/brainstride/, stays up and carries each player's progress to the new one in one tap. It has a web app manifest so it can be added to a phone's home screen.
 
 ## Quality and release process
 
