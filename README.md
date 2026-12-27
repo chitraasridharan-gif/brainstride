@@ -1,6 +1,6 @@
-# BStride (formerly BrainStride)
+# BStride
 
-**Your brain fitness coach.** Short, friendly brain games for every day, plus a Calm corner, in English and தமிழ் (Tamil).
+**Your daily habit for an active mind.** Short, friendly brain games for every day, plus a Calm corner, in English and தமிழ் (Tamil).
 
 **▶ Play now:** https://bstride.app
 **Follow:** [@bstride_official](https://www.instagram.com/bstride_official/) on Instagram
@@ -49,7 +49,7 @@ Accessibility is part of that promise. People with disabilities deserve the same
 ## Quality and release process
 
 - **71 unit tests** cover game logic, scoring, coach rules and data migration.
-- **51 automated browser checks** (Playwright) cover every game end to end, accessibility (axe-core automated WCAG 2.2 AA checks), screen fit on six device sizes from iPhone SE to desktop, Tamil text fit, offline mode, keyboard play, large text with read aloud, the download size budget, and navigation.
+- **52 automated browser checks** (Playwright) cover every game end to end, accessibility (axe-core automated WCAG 2.2 AA checks), screen fit on six device sizes from iPhone SE to desktop, Tamil text fit, offline mode, keyboard play, large text with read aloud, the download size budget, and navigation.
 - **Preview before live:** every change goes to a separate preview page first. Nothing goes live until I approve it, and GitHub holds each live release until I do. That guards against mistakes.
 - **Feedback loop:** a one-minute feedback form that opens with the player's own progress filled in (they can edit or delete it), plus a tester log. For example, a tester noticed that one game's answers could be guessed from grammar alone, and it was redesigned within a day. When the app failed to load on a crowded airport network, it was made 40% lighter and offline-capable the same day, and a size check now guards against regressions.
 
