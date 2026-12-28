@@ -2,7 +2,7 @@
 // file next to index.html. The page opens from the phone's copy at once; a fresh copy is fetched in the
 // background and used on the next visit. Only this site's own files are kept; nothing about players is stored here.
 // To switch it off everywhere: deploy a sw.js that only calls self.registration.unregister().
-const VERSION = 'a75f659c99';
+const VERSION = 'd47d50c9fb';
 const APP = 'bs-app-' + VERSION; const FILES = 'bs-files';   // FILES: content-named files (fonts, Tamil text, question banks)
 const SCOPE = self.registration.scope; const PAGE = new URL('./', SCOPE).href;
 const PRECACHE = ["assets/atkinson-400.woff2","assets/atkinson-700.woff2","assets/banks-79824bb384.js"];
