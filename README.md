@@ -40,7 +40,7 @@ Accessibility is part of that promise. People with disabilities deserve the same
 
 ## How it's built
 
-- **Front end:** React 18 and Tailwind CSS, precompiled into one HTML file, plus a few cached files (fonts, question banks, Tamil text). Graphics are inline SVG and sounds use the Web Audio API, so there are no image or audio downloads.
+- **Front end:** React-style components on Preact, and Tailwind CSS, precompiled into one HTML file, plus a few cached files (fonts, question banks, Tamil text). Graphics are inline SVG and sounds use the Web Audio API, so there are no image or audio downloads.
 - **Game engine:** pure, seeded generators for every game at every level, kept separate from the UI so they can be unit-tested. Content is picked "fresh first", so players rarely see repeats.
 - **Coach:** a small rule-based engine (no AI): daily picks, a gentle first week, and level-up suggestions based on recent accuracy.
 - **Offline:** a small service worker keeps a copy on the phone. The app opens from it at once and quietly fetches any new version for next time.
