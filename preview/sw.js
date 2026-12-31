@@ -2,11 +2,11 @@
 // file next to index.html. The page opens from the phone's copy at once; a fresh copy is fetched in the
 // background and used on the next visit. Only this site's own files are kept; nothing about players is stored here.
 // To switch it off everywhere: deploy a sw.js that only calls self.registration.unregister().
-const VERSION = 'c20ce391d6';
+const VERSION = '6a5c3c6d2c';
 const APP = 'bs-app-' + VERSION; const FILES = 'bs-files';   // FILES: content-named files (fonts, Tamil text, question banks)
 const SCOPE = self.registration.scope; const PAGE = new URL('./', SCOPE).href;
 const PRECACHE = ["assets/atkinson-400.woff2","assets/atkinson-700.woff2","assets/banks-all-20d3a19d00.js"];
-const LANG_FILES = {"en":["assets/banks-en-748179e058.js"],"ta":["assets/ta-07113bf751.js","assets/banks-ta-7cdd989513.js"]}; // per language: the page keeps these itself on a first visit (keepFile in the app)
+const LANG_FILES = {"en":["assets/banks-en-748179e058.js"],"ta":["assets/ta-07113bf751.js","assets/banks-ta-4c3e7212c3.js"]}; // per language: the page keeps these itself on a first visit (keepFile in the app)
 const TA_RE = /\/assets\/(ta|banks-ta)-[0-9a-f]+\.js$/; const EN_RE = /\/assets\/banks-en-[0-9a-f]+\.js$/;
 const ONE_FILE_RE = /\/assets\/banks-[0-9a-f]+\.js$/; // before 2026-12-30 both languages shared one file
 const OLD_RE = /\/assets\/(ta|banks|banks-all|banks-en|banks-ta)-[0-9a-f]+\.js$/;
