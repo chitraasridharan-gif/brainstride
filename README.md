@@ -44,11 +44,11 @@ Accessibility is part of that promise. People with disabilities deserve the same
 - **Game engine:** pure, seeded generators for every game at every level, kept separate from the UI so they can be unit-tested. Content is picked "fresh first", so players rarely see repeats.
 - **Coach:** a small rule-based engine (no AI): daily picks, a gentle first week, and level-up suggestions based on recent accuracy.
 - **Offline:** a small service worker keeps a copy on the phone. The app opens from it at once and quietly fetches any new version for next time.
-- **Hosting:** GitHub Pages at https://bstride.app (repo [bstride-app](https://github.com/chitraasridharan-gif/bstride-app)). The original address, https://chitraasridharan-gif.github.io/brainstride/, stays up and carries each player's progress to the new one in one tap. Visitors with nothing saved there go straight to BStride.app; others see a reminder to move. It has a web app manifest so it can be added to a phone's home screen.
+- **Hosting:** GitHub Pages at https://bstride.app (repo [bstride-app](https://github.com/chitraasridharan-gif/bstride-app)). The original address, https://chitraasridharan-gif.github.io/brainstride/, stays up and sends visitors on to BStride.app, with any saved progress. Home screen icons show a card that moves it in one tap. It has a web app manifest so it can be added to a phone's home screen.
 
 ## Quality and release process
 
-- **84 unit tests** cover game logic, scoring, coach rules and data migration.
+- **86 unit tests** cover game logic, scoring, coach rules and data migration.
 - **64 automated browser checks** (Playwright) cover every game end to end, accessibility (axe-core automated WCAG 2.2 AA checks), screen fit on six device sizes from iPhone SE to desktop, Tamil text fit, offline mode, keyboard play, large text with read aloud, the download size budget, navigation, and hidden or cut-off tips on phones, a tablet and a computer.
 - **Preview before live:** changes go to a separate preview page first. Nothing goes live until I approve it, and GitHub holds each live release until I do. That guards against mistakes.
 - **Feedback loop:** a one-minute feedback form that opens with the player's own progress filled in (they can edit or delete it), plus a tester log. For example, a tester noticed that one game's answers could be guessed from grammar alone, and it was redesigned within a day. When the app failed to load on a crowded airport network, it was made 40% lighter and offline-capable the same day, and a size check now guards against regressions.
